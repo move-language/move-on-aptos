@@ -95,8 +95,8 @@ fn report_error(
         // First print the sequence of calls leading us to the issue
         for i in 1..call_chain.len() {
             let previous_fun = print_fun(call_chain[i - 1].0);
-            let this_fun = print_fun(call_chain[1].0);
-            let this_loc = env.get_node_loc(call_chain[1].1);
+            let this_fun = print_fun(call_chain[i].0);
+            let this_loc = env.get_node_loc(call_chain[i].1);
             call_chain_info.push((
                 this_loc,
                 format!(
