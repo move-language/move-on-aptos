@@ -1169,7 +1169,7 @@ fn exp_(context: &mut Context, initial_ne: N::Exp) -> T::Exp {
                             context.add_ordered_constraint(
                                 er.exp.loc,
                                 bop.value.symbol(),
-                                el.ty.clone(),
+                                er.ty.clone(),
                             );
                             let operand_ty =
                                 join(context, bop.loc, msg, el.ty.clone(), er.ty.clone());
