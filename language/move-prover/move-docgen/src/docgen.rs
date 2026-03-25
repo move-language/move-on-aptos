@@ -708,7 +708,7 @@ impl<'env> Docgen<'env> {
 
         let spec_block_map = self.organize_spec_blocks(module_env);
 
-        if !module_env.get_structs().count() > 0 {
+        if module_env.get_structs().count() > 0 {
             for s in module_env
                 .get_structs()
                 .filter(|s| !s.is_test_only())
